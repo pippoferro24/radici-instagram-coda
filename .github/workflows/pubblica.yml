@@ -1,0 +1,51 @@
+name: Pubblica su Instagram
+
+on:
+  schedule:
+    # ogni 10 minuti, sfasato rispetto all'ora piena (meno code sui runner di GitHub)
+    - cron: '3,13,23,33,43,53 * * * *'
+  workflow_dispatch:
+    inputs:
+      check:
+        description: 'Solo verifica (token, immagini, coda) senza pubblicare'
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pubblica-instagram
+  cancel-in-progress: false
+
+jobs:
+  pubblica:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Pubblica i post dovuti
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          META_LONG_USER_TOKEN: ${{ secrets.META_LONG_USER_TOKEN }}
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.check }}" = "true" ]; then
+            node publisher/publish.mjs --check
+          else
+            node publisher/publish.mjs
+          fi
+      - name: Registra i post pubblicati
+        if: always()
+        run: |
+          git config user.name "radici-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add coda
+          if ! git diff --cached --quiet; then
+            git commit -m "Registro pubblicazioni $(date -u +%Y-%m-%dT%H:%MZ)"
+            git pull --rebase
+            git push
+          fi
