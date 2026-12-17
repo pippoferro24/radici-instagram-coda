@@ -1,6 +1,6 @@
-# Calendario Instagram — iRadici
+# Calendario Instagram + Facebook — iRadici
 
-Post programmati per [@iradici](https://instagram.com/iradici). Orari in **Europe/Rome**.
+Post programmati per Instagram [@iradici_official](https://instagram.com/iradici_official) e per la Pagina Facebook iRadici. Orari in **Europe/Rome**.
 Un job di GitHub Actions ([pubblica.yml](.github/workflows/pubblica.yml)) controlla la coda ogni 10 minuti e pubblica con la **Graph API ufficiale di Meta**.
 
 | | Quando | Tema | Stato | |
