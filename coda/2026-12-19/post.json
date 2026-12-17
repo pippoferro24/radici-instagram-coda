@@ -1,18 +1,18 @@
 {
   "date": "2026-12-19",
   "time": "10:30",
-  "pillar": "P2",
-  "format": "carousel",
-  "theme": "Regali: meno giocattoli, più gioco",
-  "hook": "Il regalo che dura di più costa poco.",
-  "caption": "Il regalo che giocherà più a lungo spesso è il più semplice. 🎁\n\nIn queste settimane arrivano pacchi da tutti: nonni, zii, amici. Ed è normale che un bambino, davanti a tanti giochi insieme, salti dall’uno all’altro senza fermarsi su nessuno.\n\nMontessori e Pikler ci lasciano un’idea utile: meno oggetti, scelti bene, e tanto tempo per esplorarli. Soprattutto giochi «aperti», che non fanno una cosa sola ma diventano quello che il bambino immagina.\n\nNel carosello trovi qualche idea divisa per età e un trucco per i tanti regali: tenerne fuori pochi e ruotarli ogni tanto.\n\nNessuna regola da rispettare, solo uno sguardo diverso sul gioco.\n\nSalvalo per la lista dei regali, o mandalo a chi ti chiede «cosa gli prendo?» 🙂 E da voi, qual è il gioco che resiste a tutti gli altri?",
+  "pillar": "P1",
+  "format": "single",
+  "theme": "Il bambino assaggia già in pancia",
+  "hook": "Quello che mangi in gravidanza, tuo figlio lo assaggia già.",
+  "caption": "Lo sapevi che il bambino comincia ad assaggiare il mondo ancora prima di nascere? 🥕\n\nGià dal primo trimestre deglutisce piccole quantità di liquido amniotico, e il liquido amniotico cambia sapore in base a quello che mangia la mamma.\n\nUno studio della psicologa Julie Mennella (2001) ha osservato che i neonati delle mamme che avevano bevuto succo di carota in gravidanza accettavano più volentieri la pappa alla carota. Nel 2022 un gruppo dell'Università di Durham ha visto con l'ecografia 4D che, alla 32ª e 36ª settimana, i feti reagivano in modo diverso alla carota e al cavolo riccio assunti dalla mamma.\n\nNon serve una dieta speciale: una alimentazione varia, concordata con chi ti segue in gravidanza, è già un primo, piccolo viaggio nei sapori di casa.\n\nQual è il cibo che più hai desiderato in gravidanza? Raccontacelo nei commenti.",
   "hashtags": [
-    "#giocolibero",
-    "#montessoriacasa",
-    "#pikler",
-    "#regalibambini",
-    "#primainfanzia"
+    "#gravidanza",
+    "#gravidanzaconsapevole",
+    "#futuramamma",
+    "#alimentazioneingravidanza",
+    "#sviluppofetale"
   ],
-  "alt": "Carosello illustrato di iRadici in 8 slide su fondo crema. Copertina: una scatola regalo gialla aperta con cubi di legno colorati e una stoffa verde, titolo «Il regalo che dura di più costa poco». Le slide spiegano perché pochi giochi favoriscono un gioco più profondo, la differenza tra giochi aperti e chiusi, idee per età (0–12 mesi, 1–3 anni, 3–6 anni) e il consiglio di ruotare i regali. Ultima slide verde: qual è il gioco preferito da voi?",
+  "alt": "Illustrazione morbida a matite colorate e acquerello: una donna incinta seduta a tavola sorride mentre mangia una carota, accanto un cesto di verdure colorate. Titolo «Assaggia già in pancia» e tre punti: dalla 12ª settimana circa deglutisce liquido amniotico, il liquido prende i sapori di ciò che mangi, dopo la nascita riconosce i gusti già incontrati.",
   "stato": "programmato"
 }

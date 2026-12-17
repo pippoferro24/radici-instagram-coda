@@ -1,18 +1,18 @@
 {
   "date": "2026-12-27",
   "time": "20:45",
-  "pillar": "P3",
+  "pillar": "P1",
   "format": "carousel",
-  "theme": "Il rituale della buonanotte",
-  "hook": "Il rituale della buonanotte: 5 idee.",
-  "caption": "In vacanza gli orari saltano, e la nanna diventa più difficile? Il rituale può essere il filo che resta. 🌙\n\nLa sera, per un bambino piccolo, è un passaggio delicato: deve lasciare andare una giornata piena e separarsi da te per qualche ora. Un rituale sempre uguale rende quel passaggio prevedibile, e quindi più sicuro.\n\nNon serve che sia lungo o speciale. Serve che sia vostro, e che si ripeta.\n\nNel carosello trovi 5 idee: la stessa sequenza, una storia (anche la stessa per settimane), il racconto della giornata in tre frasi, un oggetto che accompagna nel sonno e una frase di chiusura solo vostra.\n\nNei giorni di feste, viaggi e parenti, l’orario può cambiare. Il rituale, se riesci, tienilo.\n\nSalvalo per stasera. E da voi, qual è la frase della buonanotte?",
+  "theme": "La fase dei «perché»",
+  "hook": "Tra i 2 e i 5 anni un bambino fa decine di domande all'ora. Ecco perché.",
+  "caption": "«Perché la luna ci segue?» «Perché il nonno ha i capelli bianchi?» «Perché?» «Perché?» Se in casa c'è un bambino tra i 2 e i 5 anni, sai di cosa parliamo. 🌙\n\nNon è una fase per mettere alla prova la tua pazienza. Le ricerche di Michelle Chouinard hanno contato in media 76 domande all'ora nelle conversazioni dei bambini con gli adulti, e quelle di Brandy Frazier mostrano che i bambini cercano davvero spiegazioni: se non le ricevono, ripetono la domanda.\n\nNel carosello trovi come rispondere senza fare lezioni, come trasformare una domanda in una conversazione e cosa dire quando non sai la risposta o sei semplicemente stanco.\n\nE tu, qual è il perché più bello, o più difficile, che ti hanno fatto? Scrivilo nei commenti.",
   "hashtags": [
-    "#nanna",
-    "#sonnobambini",
-    "#ritualidellasera",
-    "#attaccamento",
+    "#sviluppobambino",
+    "#linguaggiobambini",
+    "#curiosità",
+    "#genitorialità",
     "#primainfanzia"
   ],
-  "alt": "Carosello illustrato di iRadici in 8 slide su fondo crema. Copertina: una luna gialla con stelline, un libro aperto verde e una piccola lampada, titolo «Il rituale della buonanotte». Le slide spiegano perché un rituale aiuta il bambino a separarsi la sera e propongono 5 idee: sempre la stessa sequenza, una storia ripetuta, il racconto della giornata, un oggetto transizionale (Winnicott) e una frase di chiusura. Ultima slide verde con l’invito a salvare.",
+  "alt": "Carosello illustrato di iRadici in 8 slide. Copertina: una bambina di circa quattro anni seduta sull'erba indica la luna nel cielo della sera mentre la mamma accanto a lei la guarda sorridendo; titolo «L'età dei perché» e tre punti. Le slide spiegano le ricerche di Chouinard e Frazier e come rispondere: breve e vero, rilanciare la domanda, dire non lo so, rimandare quando si è stanchi.",
   "stato": "programmato"
 }
