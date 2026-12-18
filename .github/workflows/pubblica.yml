@@ -21,12 +21,15 @@ concurrency:
 jobs:
   pubblica:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 358
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Aspetta l'orario se un post è vicino
+        if: github.event_name != 'workflow_dispatch' || !inputs.check
+        run: node publisher/attesa.mjs
       - name: Pubblica i post dovuti
         env:
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
